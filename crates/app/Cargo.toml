@@ -1,0 +1,21 @@
+[package]
+name = "roostly"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+arboard = "3.7.0"
+eframe = { version = "0.37.0", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "wayland", "x11"] }
+fs2 = "0.4.3"
+image = { version = "0.25", default-features = false, features = ["png"] }
+libc = "0.2"
+rust-i18n = "4.2.4"
+roostly-core = { version = "0.1.0", path = "../core" }
+serde_json = "1.0.154"
+termd = { version = "0.1.0", path = "../termd" }
+uuid = "1.29.3"
+vt100 = "0.18.1"
+
+[dev-dependencies]
+serde_yaml = "0.9.34"

@@ -1,0 +1,179 @@
+_version: 1
+menu:
+  file: File
+  edit: Edit
+  view: View
+  panel: Panel
+  tabs: Tabs
+  help: Help
+  language: Language
+  preferences: Preferences…
+  statistics: Statistics
+  new_tab: New tab
+  rename_tab: Rename tab
+  close_tab: Close tab
+  quit: Quit
+  copy_screen: Copy
+  select_all: Select all
+  paste: Paste
+  zoom_in: Zoom in
+  zoom_out: Zoom out
+  zoom_reset: Reset zoom
+  scroll_top: Scrollback start
+  scroll_bottom: Scrollback end
+  split_right: Split right
+  split_down: Split down
+  close_pane: Close pane
+  focus_left: Focus left
+  focus_right: Focus right
+  focus_up: Focus up
+  focus_down: Focus down
+  next_tab: Next tab
+  previous_tab: Previous tab
+  next_attention: Next attention
+  shortcuts: Keyboard shortcuts
+  about: About Roostly
+language:
+  system: System
+  english: English
+  spanish: Español
+tab:
+  default_name: "Terminal %{number}"
+  unnamed: Terminal
+empty:
+  no_tabs: No open tabs
+  no_tabs_subtitle: Create one with + or Ctrl+Shift+T.
+  no_terminal: Pane without a terminal
+  no_terminal_subtitle: The session for this pane could not be found.
+shortcuts:
+  title: Keyboard shortcuts
+  note: Ctrl+Shift shortcuts are designed not to clash with the shell.
+  new_tab: New tab
+  close_tab: Close tab
+  rename_tab: Rename tab
+  next_tab: Next tab
+  previous_tab: Previous tab
+  split_right: Split right
+  split_down: Split down
+  close_pane: Close pane
+  focus_panes: Move focus between panes
+  next_attention: Next attention
+  copy: Copy
+  paste: Paste
+  zoom: Zoom
+  scrollback: Scrollback
+  scroll_edges: Start/end of scrollback
+  shortcuts: Shortcuts
+  quit: Quit
+about:
+  title: About Roostly
+  version: "version %{version}"
+  stack: "Linux terminal in Rust · egui + vt100 + portable-pty"
+  status: "v0.1: tabs, splits, menu, persistent sessions and token usage."
+  daemon: "Own daemon (termd) + protocol v3."
+  view_shortcuts: View keyboard shortcuts
+error:
+  notice: "Notice: %{message}"
+  generic: Error
+  load_state: State could not be loaded
+  start_daemon: The session daemon could not be started
+  restart_daemon: The session daemon could not be restarted
+  list_sessions: Sessions could not be listed
+  restore_pane: The pane could not be restored
+  open_terminal: The terminal could not be opened
+  save: The workspace could not be saved
+  split_pane: The pane could not be split
+  close_pane: The pane could not be closed
+  clipboard: The clipboard could not be read
+  daemon_restarted: "Daemon restarted: sessions restored without processes"
+  bad_event: Invalid agent event
+terminal:
+  exited: Process finished
+  exited_code: "Process finished (code %{code})"
+  restart: Enter to restart
+  disconnected: Daemon connection lost — Enter to retry
+  missing: Pane without a terminal
+attention:
+  confirmation: Waiting for confirmation
+  input: Waiting for input
+  error: Agent error
+  done: Done
+  working: Working
+  next: Next attention
+  none: No pending attention
+  detected_screen: Detected on screen
+  source_hook: Hook
+  source_adapter: Adapter
+  source_helper: Helper
+  source_heuristic: Screen
+  dismiss: Dismiss
+scrollback:
+  offset: "scrollback +%{offset}"
+settings:
+  title: Preferences
+  general: General
+  language: Language
+  show_tokens: Show token usage in panes
+  data: Data
+  attention: Attention
+  heuristics: Detect confirmations on screen
+  heuristics_hint: Approximate fallback when an agent has no hook.
+  dismiss_on_input: Clear attention when typing
+  notifications: Notifications
+  notifications_desktop: Desktop notifications
+  notifications_sound: Sound
+  usage_retention: Usage retention (months)
+  close: Close
+  usage_path: Usage data
+  pricing_note: Cost estimates are not enabled in this version.
+stats:
+  title: Statistics
+  back: Back to terminals
+  subtitle: Input and output token usage across your agents and projects.
+  period: Period
+  today: Today
+  last_7_days: Last 7 days
+  last_30_days: Last 30 days
+  all: All time
+  refresh: Refresh
+  export: Export CSV
+  empty: No usage data yet
+  empty_hint: Configure an agent hook to start collecting input/output tokens.
+  loading: Loading local data…
+  input: Input tokens
+  output: Output tokens
+  input_short: in
+  output_short: out
+  total: Total tokens
+  sessions: Sessions
+  turns: Turns
+  activity: Activity
+  activity_hint: Daily token usage
+  tokens_by_day: Tokens by day
+  days_with_agents: "%{active} of %{total} days with agents"
+  per_day: "%{value}/day"
+  input_lower: input
+  output_lower: output
+  today_short: today
+  when_they_work: When they work
+  most_active: "most active %{day} %{hour} h"
+  weekdays: "Mon,Tue,Wed,Thu,Fri,Sat,Sun"
+  less: less
+  more: more
+  no_activity: No activity in this period.
+  of_total: "%{percent}% of total"
+  input_output: input + output
+  turns_short: "%{count} turns"
+  avg_tokens: "%{value} avg / turn"
+  by_project: By project
+  by_model: By model
+  by_session: By session
+  project: Project
+  model: Model
+  session: Session
+  tokens: Tokens
+  source: Source
+  unknown: Unknown
+  exported: "CSV exported to %{path}"
+  export_failed: "CSV export failed: %{error}"
+  no_cost: Cost estimates are out of scope for this version.

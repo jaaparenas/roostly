@@ -1,0 +1,20 @@
+[package]
+name = "termd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+fs2 = "0.4.3"
+libc = "0.2.191"
+portable-pty = "0.9.0"
+roostly-core = { version = "0.1.0", path = "../core" }
+roostly-protocol = { version = "0.1.0", path = "../protocol" }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+uuid = { version = "1.29.3", features = ["v4", "serde"] }
+vt100 = "0.18.1"
+
+[dev-dependencies]
+tempfile = "3.27.0"
+uuid = "1.29.3"

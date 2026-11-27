@@ -1,0 +1,179 @@
+_version: 1
+menu:
+  file: Archivo
+  edit: Editar
+  view: Ver
+  panel: Panel
+  tabs: Pestañas
+  help: Ayuda
+  language: Idioma
+  preferences: Preferencias…
+  statistics: Estadísticas
+  new_tab: Nueva pestaña
+  rename_tab: Renombrar pestaña
+  close_tab: Cerrar pestaña
+  quit: Salir
+  copy_screen: Copiar
+  select_all: Seleccionar todo
+  paste: Pegar
+  zoom_in: Aumentar zoom
+  zoom_out: Disminuir zoom
+  zoom_reset: Restablecer zoom
+  scroll_top: Inicio del scrollback
+  scroll_bottom: Final del scrollback
+  split_right: Dividir a la derecha
+  split_down: Dividir abajo
+  close_pane: Cerrar panel
+  focus_left: Foco a la izquierda
+  focus_right: Foco a la derecha
+  focus_up: Foco arriba
+  focus_down: Foco abajo
+  next_tab: Siguiente pestaña
+  previous_tab: Pestaña anterior
+  next_attention: Siguiente atención
+  shortcuts: Atajos de teclado
+  about: Acerca de Roostly
+language:
+  system: Sistema
+  english: English
+  spanish: Español
+tab:
+  default_name: "Terminal %{number}"
+  unnamed: Terminal
+empty:
+  no_tabs: No hay pestañas abiertas
+  no_tabs_subtitle: Crea una con el botón + o Ctrl+Shift+T.
+  no_terminal: Panel sin terminal
+  no_terminal_subtitle: No se encontró la sesión de este panel.
+shortcuts:
+  title: Atajos de teclado
+  note: Los atajos con Ctrl+Shift no chocan con los de la shell.
+  new_tab: Nueva pestaña
+  close_tab: Cerrar pestaña
+  rename_tab: Renombrar pestaña
+  next_tab: Siguiente pestaña
+  previous_tab: Pestaña anterior
+  split_right: Dividir a la derecha
+  split_down: Dividir abajo
+  close_pane: Cerrar panel
+  focus_panes: Mover foco entre paneles
+  next_attention: Siguiente atención
+  copy: Copiar
+  paste: Pegar
+  zoom: Zoom
+  scrollback: Scrollback
+  scroll_edges: Inicio/final del scrollback
+  shortcuts: Atajos de teclado
+  quit: Salir
+about:
+  title: Acerca de Roostly
+  version: "versión %{version}"
+  stack: "Terminal Linux en Rust · egui + vt100 + portable-pty"
+  status: "v0.1: pestañas, splits, menú, sesiones persistentes y uso de tokens."
+  daemon: "Daemon propio (termd) + protocolo v3."
+  view_shortcuts: Ver atajos de teclado
+error:
+  notice: "Aviso: %{message}"
+  generic: Error
+  load_state: No se pudo cargar el estado
+  start_daemon: No se pudo arrancar el daemon
+  restart_daemon: No se pudo reiniciar el daemon
+  list_sessions: No se pudieron listar las sesiones
+  restore_pane: No se pudo restaurar el panel
+  open_terminal: No se pudo abrir la terminal
+  save: No se pudo guardar el workspace
+  split_pane: No se pudo dividir el panel
+  close_pane: No se pudo cerrar el panel
+  clipboard: No se pudo leer el portapapeles
+  daemon_restarted: "Daemon reiniciado: sesiones restauradas sin procesos"
+  bad_event: Evento de agente inválido
+terminal:
+  exited: Proceso terminado
+  exited_code: "Proceso terminado (código %{code})"
+  restart: Enter para reiniciar
+  disconnected: Conexión con el daemon perdida — Enter para reintentar
+  missing: Panel sin terminal
+attention:
+  confirmation: Esperando confirmación
+  input: Esperando respuesta
+  error: Error del agente
+  done: Completado
+  working: Trabajando
+  next: Siguiente atención
+  none: No hay atenciones pendientes
+  detected_screen: Detectado en pantalla
+  source_hook: Hook
+  source_adapter: Adaptador
+  source_helper: Helper
+  source_heuristic: Pantalla
+  dismiss: Descartar
+scrollback:
+  offset: "scrollback +%{offset}"
+settings:
+  title: Preferencias
+  general: General
+  language: Idioma
+  show_tokens: Mostrar consumo de tokens en los paneles
+  data: Datos
+  attention: Atención
+  heuristics: Detectar confirmaciones en pantalla
+  heuristics_hint: Fallback aproximado cuando un agente no tiene hook.
+  dismiss_on_input: Limpiar la atención al escribir
+  notifications: Notificaciones
+  notifications_desktop: Notificaciones de escritorio
+  notifications_sound: Sonido
+  usage_retention: Retención de usage (meses)
+  close: Cerrar
+  usage_path: Datos de usage
+  pricing_note: El coste estimado no está habilitado en esta versión.
+stats:
+  title: Estadísticas
+  back: Volver a terminales
+  subtitle: Consumo de tokens de entrada y salida de tus agentes y proyectos.
+  period: Periodo
+  today: Hoy
+  last_7_days: Últimos 7 días
+  last_30_days: Últimos 30 días
+  all: Todo
+  refresh: Actualizar
+  export: Exportar CSV
+  empty: Todavía no hay datos de uso
+  empty_hint: Configura un hook de agente para empezar a recoger tokens de entrada/salida.
+  loading: Cargando datos locales…
+  input: Tokens de entrada
+  output: Tokens de salida
+  input_short: ent
+  output_short: sal
+  total: Tokens totales
+  sessions: Sesiones
+  turns: Turnos
+  activity: Actividad
+  activity_hint: Tokens por día
+  tokens_by_day: Tokens por día
+  days_with_agents: "%{active} de %{total} días con agentes"
+  per_day: "%{value}/día"
+  input_lower: entrada
+  output_lower: salida
+  today_short: hoy
+  when_they_work: Cuándo trabajan
+  most_active: "más activo %{day} %{hour} h"
+  weekdays: "lun,mar,mié,jue,vie,sáb,dom"
+  less: menos
+  more: más
+  no_activity: Sin actividad en este periodo.
+  of_total: "%{percent}% del total"
+  input_output: entrada + salida
+  turns_short: "%{count} turnos"
+  avg_tokens: "%{value} media / turno"
+  by_project: Por proyecto
+  by_model: Por modelo
+  by_session: Por sesión
+  project: Proyecto
+  model: Modelo
+  session: Sesión
+  tokens: Tokens
+  source: Fuente
+  unknown: Desconocido
+  exported: "CSV exportado a %{path}"
+  export_failed: "No se pudo exportar el CSV: %{error}"
+  no_cost: El coste estimado queda fuera de esta versión.

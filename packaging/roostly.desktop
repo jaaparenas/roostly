@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Roostly
+GenericName=Terminal
+Comment=Terminal with tabs, splits, and persistent sessions
+Exec=roostly
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;Utility;
+Keywords=terminal;shell;console;tabs;splits;
